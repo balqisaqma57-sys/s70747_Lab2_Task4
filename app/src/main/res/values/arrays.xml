@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string-array name="interests"> [cite: 187]
+            <item>Mobile Development</item> [cite: 188]
+            <item>UI/UX Design</item> [cite: 189]
+            <item>Cloud DevOps</item> [cite: 190]
+            <item>Game Development</item> [cite: 191]
+            <item>Data Science</item> [cite: 192]
+        </string-array>
+</resources>

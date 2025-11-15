@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lab Widgets Kotlin</string> [cite: 171]
+    <string name="label_email">Email</string> [cite: 172]
+    <string name="label_password">Password</string> [cite: 173]
+    <string name="hint_email">you@example.com</string> [cite: 174]
+    <string name="hint_password">Minimum 6 characters</string> [cite: 175]
+    <string name="switch_newsletter">Subscribe to newsletter</string> [cite: 176]
+    <string name="label_interest">Interest</string> [cite: 177]
+    <string name="btn_create">Create Account</string> [cite: 178]
+    <string name="seek_label">Text size</string> [cite: 179]
+    <style name="Theme.LabWidgets" parent="Theme.Material3.Light.NoActionBar"/>
+
+</resources>
